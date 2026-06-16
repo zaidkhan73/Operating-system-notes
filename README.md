@@ -1,5 +1,3 @@
-# Operating-system-notes
-
 # 🖥️ Operating System Notes
 
 > Comprehensive notes covering all major OS concepts — from process management to disk scheduling.
